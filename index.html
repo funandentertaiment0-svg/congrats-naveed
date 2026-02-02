@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Congratulations Naveed</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  font-size: 60px;
+  color: white;
+  text-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+  z-index: 10;
+}
+
+.balloon {
+  position: absolute;
+  width: 60px;
+  height: 80px;
+  background: red;
+  border-radius: 50%;
+  animation: float 6s linear infinite;
+}
+
+.balloon:after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 40px;
+  background: white;
+  top: 80px;
+  left: 29px;
+}
+
+@keyframes float {
+  0% { bottom: -100px; }
+  100% { bottom: 110%; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 CONGRATULATIONS NAVEED 🎉</h1>
+
+<script>
+alert("🎉 CONGRATULATIONS NAVEED 🎉");
+
+for (let i = 0; i < 20; i++) {
+  let balloon = document.createElement("div");
+  balloon.className = "balloon";
+  balloon.style.left = Math.random() * 100 + "vw";
+  balloon.style.background = `hsl(${Math.random()*360},80%,60%)`;
+  balloon.style.animationDuration = (4 + Math.random()*4) + "s";
+  document.body.appendChild(balloon);
+}
+</script>
+
+</body>
+</html>
